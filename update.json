@@ -1,7 +1,7 @@
 {
   "versionCode": 137,
   "versionName": "2.19.27",
-  "apkUrl": "https://aka.doubaocdn.com/s/F3eAYuhnBD",
+  "apkUrl": "https://aka.doubaocdn.com/s/oUwW2QKYdV",
   "sha256": "1e66122035dfde45eff1bc61b184beeb1f4cdb9897f8661c9283f5d23b5f6956",
   "changelog": "2.19.27：修五处——无障碍没开时「打开手电筒」不再被塞进等待队列后作废，本地规则命中 1 步直接开灯；「打开设置」这类确实需要无障碍的指令仍会排队，无障碍恢复后「打开计算器」「亮度调到 60%」回归通过。"
 }
